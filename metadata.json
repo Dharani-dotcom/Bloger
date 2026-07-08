@@ -1,0 +1,6 @@
+{
+  "name": "Blog Platform",
+  "description": "A fully functional blogging platform with user registration, authentication, blog post creation/management, and comment interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
